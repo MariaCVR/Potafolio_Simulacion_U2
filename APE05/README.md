@@ -436,7 +436,7 @@ Mediante las condiciones del teorema de Hull-Dobell se determinó un período te
 
 ## 11. Referencia académica
 
-Universidad Nacional de Loja. (2026). Guía de Actividades Práctico-Experimentales Nro. 004: Práctica Nro. 05, Implementación y análisis del Generador Congruencial Lineal en Python y Java. Asignatura Simulación, quinto ciclo, Unidad 2. Docente: José O. Guamán Q.
+Universidad Nacional de Loja. (2026). Guía de Actividades Práctico-Experimentales Nro. 005: Práctica Nro. 05, Implementación y análisis del Generador Congruencial Lineal en Python y Java. Asignatura Simulación, quinto ciclo, Unidad 2. Docente: José O. Guamán Q.
 
 ---
 
