@@ -1,0 +1,5 @@
+N,pi_estimado,error_absoluto_pi,chi2,D,tiempo_ms_python,tiempo_ms_java,misma_huella
+1000,,,,,,,
+10000,,,,,,,
+100000,,,,,,,
+1000000,,,,,,,
