@@ -1,0 +1,4 @@
+experimento,objetivo,propuesta,m,candidatos,aceptados,rechazados,eficiencia_experimental_pct,eficiencia_teorica_pct,diferencia_absoluta_pp
+complementaria_1000,Complementaria,Uniforme,3,1000,360,640,36.0,33.33333333333333,2.6666666666666714
+complementaria_5000,Complementaria,Uniforme,3,5000,1670,3330,33.4,33.33333333333333,0.06666666666666998
+complementaria_10000,Complementaria,Uniforme,3,10000,3321,6679,33.21,33.33333333333333,0.12333333333332774

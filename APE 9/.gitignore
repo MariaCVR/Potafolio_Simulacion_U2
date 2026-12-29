@@ -1,0 +1,25 @@
+# Entornos y archivos de Python
+.venv/
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+dist/
+
+# Cachés y configuración local
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+*~
+*.tmp
+*.[pP][dD][fF]

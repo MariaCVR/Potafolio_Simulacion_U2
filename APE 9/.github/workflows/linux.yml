@@ -1,0 +1,47 @@
+name: Validación en Linux
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.12", "3.14", "3.15"]
+    env:
+      MPLBACKEND: Agg
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Instalar y comprobar dependencias
+        run: |
+          python -m pip install -r requirements.txt
+          python -m pip check
+      - name: Ejecutar pruebas
+        run: python -m unittest discover -s tests -v
+      - name: Ejecutar la práctica sin escritorio
+        run: |
+          unset DISPLAY WAYLAND_DISPLAY
+          python main.py --salida "$RUNNER_TEMP/practica-09"
+      - name: Comprobar los archivos de la ejecución
+        run: |
+          cd "$RUNNER_TEMP/practica-09"
+          for archivo in \
+            histograma_distribucion_principal.png aceptados_rechazados_principal.png \
+            histograma_distribucion_complementaria.png aceptados_rechazados_complementaria.png \
+            comparacion_eficiencias.png comparacion_propuestas.png \
+            resultados_principal.csv resultados_complementaria.csv comparacion_propuestas.csv \
+            comparacion_estadistica.csv muestras_generadas.csv configuracion.json
+          do
+            test -s "$archivo" || { echo "Falta un archivo válido ($archivo)" >&2; exit 1; }
+          done

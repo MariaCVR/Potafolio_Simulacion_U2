@@ -1,0 +1,122 @@
+{
+  "semilla": 42,
+  "tamanos_simulaciones": [
+    1000,
+    5000,
+    10000
+  ],
+  "candidatos_por_propuesta": 10000,
+  "generador": "PCG64",
+  "esquema_flujos": "SeedSequence.spawn; en cada flujo se genera X antes que U",
+  "soporte": [
+    0,
+    1
+  ],
+  "ddof": 0,
+  "metodo_ks": "exact",
+  "versiones": {
+    "python": "3.13.17",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.8"
+  },
+  "ensayos": [
+    {
+      "experimento": "principal_1000",
+      "objetivo": "Principal",
+      "f_x": "2x",
+      "propuesta": "Uniforme",
+      "g_x": "1",
+      "m": 2,
+      "candidatos": 1000,
+      "clave_flujo": [
+        0
+      ]
+    },
+    {
+      "experimento": "principal_5000",
+      "objetivo": "Principal",
+      "f_x": "2x",
+      "propuesta": "Uniforme",
+      "g_x": "1",
+      "m": 2,
+      "candidatos": 5000,
+      "clave_flujo": [
+        1
+      ]
+    },
+    {
+      "experimento": "principal_10000",
+      "objetivo": "Principal",
+      "f_x": "2x",
+      "propuesta": "Uniforme",
+      "g_x": "1",
+      "m": 2,
+      "candidatos": 10000,
+      "clave_flujo": [
+        2
+      ]
+    },
+    {
+      "experimento": "complementaria_1000",
+      "objetivo": "Complementaria",
+      "f_x": "3x²",
+      "propuesta": "Uniforme",
+      "g_x": "1",
+      "m": 3,
+      "candidatos": 1000,
+      "clave_flujo": [
+        3
+      ]
+    },
+    {
+      "experimento": "complementaria_5000",
+      "objetivo": "Complementaria",
+      "f_x": "3x²",
+      "propuesta": "Uniforme",
+      "g_x": "1",
+      "m": 3,
+      "candidatos": 5000,
+      "clave_flujo": [
+        4
+      ]
+    },
+    {
+      "experimento": "complementaria_10000",
+      "objetivo": "Complementaria",
+      "f_x": "3x²",
+      "propuesta": "Uniforme",
+      "g_x": "1",
+      "m": 3,
+      "candidatos": 10000,
+      "clave_flujo": [
+        5
+      ]
+    },
+    {
+      "experimento": "propuestas_uniforme",
+      "objetivo": "Principal",
+      "f_x": "2x",
+      "propuesta": "Uniforme",
+      "g_x": "1",
+      "m": 2,
+      "candidatos": 10000,
+      "clave_flujo": [
+        6
+      ]
+    },
+    {
+      "experimento": "propuestas_alternativa",
+      "objetivo": "Principal",
+      "f_x": "2x",
+      "propuesta": "Alternativa",
+      "g_x": "0.5 + x",
+      "m": 1.3333333333333333,
+      "candidatos": 10000,
+      "clave_flujo": [
+        7
+      ]
+    }
+  ]
+}
