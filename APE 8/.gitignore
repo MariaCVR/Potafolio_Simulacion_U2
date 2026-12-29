@@ -1,0 +1,21 @@
+# Entornos virtuales y cachés de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Archivos temporales y configuraciones locales
+*.tmp
+*.swp
+*~
+.vscode/
+.idea/
+.env
+
+# Archivos PDF
+*.[Pp][Dd][Ff]
